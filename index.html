@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wsl-backup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>wsl-backup</h1>
+<p class="muted">A personal backup tool for one laptop.</p>
+
+<p>Every night, wsl-backup makes an encrypted backup of the Linux system (WSL) on its owner's Windows laptop
+and uploads it to the owner's own Google Drive, using <a href="https://rclone.org">rclone</a>.
+It is used only by its owner and is not offered to anyone else.</p>
+
+<h2>What it does in Google Drive</h2>
+<ul>
+  <li>Creates a <code>WSL-Backups</code> folder and uploads encrypted backup files into it.</li>
+  <li>Checks that each uploaded file arrived intact.</li>
+  <li>Deletes older backup files that it uploaded earlier, to save space.</li>
+  <li>Reads the Drive storage totals, to check there is room before uploading.</li>
+</ul>
+<p>It uses Google's <code>drive.file</code> permission, so it can only see files it created itself, never anything else in the Drive.</p>
+
+<p><a href="privacy.html">Privacy policy</a></p>
+</body>
+</html>
